@@ -1,0 +1,25 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="theme-color" content="#030912" />
+    <title>N.O.V.A — AI SYSTEM</title>
+    <link rel="icon" type="image/svg+xml" href="/nova-ai/nova-logo.svg" />
+    <link rel="apple-touch-icon" href="/nova-ai/nova-logo.svg" />
+    <link rel="manifest" href="/nova-ai/manifest.json" />
+    <script type="module" crossorigin src="/nova-ai/assets/index--KJmKcV7.js"></script>
+    <link rel="stylesheet" crossorigin href="/nova-ai/assets/index-BBqXX2ti.css">
+  </head>
+  <body style="margin: 0; background-color: #030912;">
+    <div id="root"></div>
+    <script>
+      if ("serviceWorker" in navigator) {
+        window.addEventListener("load", () => {
+          navigator.serviceWorker.register("/sw.js").catch(() => {});
+        });
+      }
+    </script>
+  </body>
+</html>
+
