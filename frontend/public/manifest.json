@@ -1,0 +1,25 @@
+{
+  "short_name": "N.O.V.A",
+  "name": "N.O.V.A AI System",
+  "description": "Mark III Tactical AI Assistant & Device Control HUD",
+  "start_url": "/",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#030912",
+  "theme_color": "#030912",
+  "icons": [
+    {
+      "src": "/nova-logo.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    },
+    {
+      "src": "/nova-logo.svg",
+      "sizes": "512x512",
+      "type": "image/svg+xml",
+      "purpose": "maskable"
+    }
+  ]
+}
+
