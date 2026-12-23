@@ -13,7 +13,11 @@ const app = express();
 const server = http.createServer(app);
 
 const allowedOrigins = process.env.FRONTEND_URL
-  ? [process.env.FRONTEND_URL, "http://localhost:5173"]
+  ? [
+      process.env.FRONTEND_URL,
+      "http://localhost:5173",
+      "https://muthukrishs2001.github.io",
+    ]
   : "*";
 
 app.use(
@@ -42,6 +46,15 @@ io.on("connection", (socket) => {
 
   socket.on("disconnect", () => {
     console.log("N.O.V.A. Node Disconnected:", socket.id);
+  });
+});
+
+// Root Endpoint (Fixes UptimeRobot 404 on base URL)
+app.get("/", (req, res) => {
+  res.status(200).json({
+    status: "N.O.V.A. CORE ONLINE",
+    message: "N.O.V.A. Backend Server is running smoothly",
+    timestamp: new Date().toISOString(),
   });
 });
 
